@@ -20,3 +20,14 @@ repo sync
 
 `a12s.xml` points device/vendor/kernel at varifocal public repos and hardware/slsi at LineageOS.
 Kernel revision is `a16-kernel` (work branch). **UNTESTED ON DEVICE.**
+
+## Galaxy M12 (SM-M127F / SM-M127G / SM-M127N, m12)
+
+Sync with `m12.xml` for LineageOS 24.0 (Android 17):
+
+```
+git clone https://github.com/a12s-dev/local_manifests.git -b m12 .repo/local_manifests
+repo sync
+```
+
+Build using `build/scripts/m12.sh` (`lunch lineage_m12-cp2a-userdebug && m bacon`).

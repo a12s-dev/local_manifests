@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
-  <remote  name="samsungexynos850"
-           fetch="https://github.com/samsungexynos850"
-           revision="lineage-23.2" />
+  <remote  name="a12s-dev"
+           fetch="https://github.com/a12s-dev"
+           revision="m12" />
 
   <!-- Build scripts -->
-  <project name="android_build_scripts" path="build/scripts" remote="samsungexynos850" />
+  <project name="android_build_scripts" path="build/scripts" remote="a12s-dev" />
 
 </manifest>
