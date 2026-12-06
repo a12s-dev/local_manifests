@@ -3,7 +3,7 @@
 
   <remote  name="samsungexynos850"
            fetch="https://github.com/samsungexynos850"
-           revision="lineage-23.2" />
+           revision="a12s" />
 
   <!-- Build scripts -->
   <project name="android_build_scripts" path="build/scripts" remote="samsungexynos850" />
