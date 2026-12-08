@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <project name="a12s-dev/android_device_samsung_a12s" path="device/samsung/a12s" revision="lineage-24.0" />
-  <project name="a12s-dev/android_device_samsung_a12s-common" path="device/samsung/a12s-common" revision="lineage-24.0" />
-  <project name="a12s-dev/android_kernel_samsung_exynos850" path="kernel/samsung/exynos850" revision="lineage-24.0" />
+  <project name="a12s-dev/android_device_samsung_a12s" path="device/samsung/a12s" revision="evolution-24.0" />
+  <project name="a12s-dev/android_device_samsung_a12s-common" path="device/samsung/a12s-common" revision="evolution-24.0" />
+  <project name="a12s-dev/muru" path="kernel/samsung/exynos850" revision="muru-v3" />
   <project name="a12s-dev/proprietary_vendor_samsung_a12s-common" path="vendor/samsung/a12s-common" revision="lineage-24.0" />
   <project name="a12s-dev/proprietary_vendor_samsung_a12s" path="vendor/samsung/a12s" revision="lineage-24.0" />
   <project name="LineageOS/android_device_samsung_slsi_sepolicy" path="device/samsung_slsi/sepolicy" revision="lineage-24.0" />
