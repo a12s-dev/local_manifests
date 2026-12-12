@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://varifocal.github.io">
-    <img src="./.github/readme-card.svg" width="100%" alt="a12s-dev/local_manifests" />
+  <a href="https://varifocal.github.io/projects/android/a12s/roms/">
+    <img src="./.github/readme-card.svg" width="100%" alt="local_manifests" />
   </a>
 </p>
