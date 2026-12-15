@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+  <!--
+    Drop the AOSP nested NFC HAL project (platform/hardware/samsung/nfc).
+    We provide hardware/samsung from LineageOS/android_hardware_samsung and
+    NFC from hardware/samsung_slsi/nfc; the AOSP nested project can never be
+    checked out alongside that override, which makes `repo manifest -r`
+    (build-manifest.xml) fail with "No such file or directory".
+  -->
+  <remove-project name="platform/hardware/samsung/nfc" />
   <project name="a12s-dev/android_device_samsung_a12s" path="device/samsung/a12s" revision="evolution-24.0" />
   <project name="a12s-dev/android_device_samsung_a12s-common" path="device/samsung/a12s-common" revision="evolution-24.0" />
   <project name="a12s-dev/vmuru" path="kernel/samsung/exynos850" revision="vmuru-evo-perf" />
