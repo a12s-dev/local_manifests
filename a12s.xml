@@ -4,7 +4,7 @@
 
   <project name="a12s-dev/android_device_samsung_a12s" revision="pixelos-17" path="device/samsung/a12s" remote="a12s-github" />
   <project name="a12s-dev/android_device_samsung_a12s-common" revision="pixelos-17" path="device/samsung/a12s-common" remote="a12s-github" />
-  <project name="a12s-dev/android_kernel_samsung_exynos850" path="kernel/samsung/exynos850" remote="a12s-github" />
+  <project name="a12s-dev/android_kernel_samsung_exynos850" path="kernel/samsung/exynos850" revision="android-17" remote="a12s-github" />
   <project name="a12s-dev/proprietary_vendor_samsung_a12s-common" path="vendor/samsung/a12s-common" remote="a12s-github" />
   <project name="a12s-dev/proprietary_vendor_samsung_a12s" path="vendor/samsung/a12s" remote="a12s-github" />
   <project name="LineageOS/android_device_samsung_slsi_sepolicy" path="device/samsung_slsi/sepolicy" remote="a12s-github" />
