@@ -22,4 +22,6 @@
   <project name="LineageOS/android_hardware_samsung_slsi-linaro_camera" path="hardware/samsung_slsi-linaro/camera" remote="a12s-github" />
   <project name="LineageOS/android_hardware_samsung_slsi-linaro_codec2" path="hardware/samsung_slsi-linaro/codec2" remote="a12s-github" />
   <project name="LineageOS/android_hardware_lineage_generic-ims" path="hardware/lineage/generic-ims" remote="a12s-github" />
+  <remove-project name="platform/packages/modules/ImsMedia" />
+  <project name="LineageOS/android_packages_modules_ImsMedia" path="packages/modules/ImsMedia" remote="a12s-github" />
 </manifest>
